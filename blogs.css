@@ -1,0 +1,12 @@
+.journal-card { max-width: 800px; display: grid; gap: 20px; padding: clamp(24px, 5vw, 40px); border: 1px solid #fff; border-radius: var(--radius-lg); background: var(--surface); box-shadow: var(--shadow); }
+.journal-card .eyebrow { margin: 0; }
+.journal-card h2 { max-width: 24ch; }
+.journal-card > p:not(.eyebrow) { color: var(--muted); line-height: 1.8; margin: 0; }
+.journal-meta { display: flex; flex-wrap: wrap; gap: 10px 20px; color: var(--muted); font-size: .8rem; line-height: 1.6; }
+.journal-read { width: fit-content; font-size: .85rem; text-decoration: underline; text-underline-offset: 5px; }
+.journal-post { max-width: 760px; width: 100%; margin: 0 auto; padding: 8px 0 32px; }
+.journal-header { padding: 32px 0; border-bottom: 1px solid var(--line); margin-bottom: 28px; }
+.journal-header h1 { max-width: 20ch; margin-bottom: 24px; }
+.journal-copy { display: grid; gap: 22px; }
+.journal-copy p { margin: 0; color: var(--text); font-size: 1.05rem; line-height: 1.9; }
+@media (max-width: 600px) { .journal-copy p { font-size: 1rem; line-height: 1.8; } }
