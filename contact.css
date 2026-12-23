@@ -1,0 +1,10 @@
+.contact-hero h1 { max-width:none; }
+.contact-panel h2 { font-size:1.75rem; }
+.contact-panel .card-label { color:var(--red); }
+.contact-panel .contact-mail { min-height:64px; margin-top:8px; padding-inline:12px; font-size:clamp(.88rem,4.4vw,1.25rem); }
+.contact-panel [data-open-crisp] { justify-self:stretch; margin-top:-8px; }
+.contact-panel .contact-links { margin:0; }
+.contact-panel .contact-links a { padding:9px 0; }
+.contact-topic-grid .info-card:last-child { padding-bottom:0; }
+.quote-strip p { text-align:center; }
+.contact-panel .contact-topic-grid { grid-template-columns:minmax(0,1fr); }

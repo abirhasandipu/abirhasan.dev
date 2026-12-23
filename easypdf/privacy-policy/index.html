@@ -5,25 +5,25 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>EasyPDF Privacy Policy</title>
     <meta name="description" content="How EasyPDF handles documents, Google AdMob advertising, consent choices, local storage, and permissions. Effective October 25, 2026." />
-    <link rel="stylesheet" href="../../styles.css" />
+    <link rel="stylesheet" href="../../styles.css?v=20261224" />
     <style>
       .policy-shell { width: min(920px, calc(100% - 32px)); margin: auto; padding: 32px 0 64px; position: relative; }
-      .policy-home { display: inline-flex; align-items: center; gap: 10px; margin-bottom: 32px; color: var(--muted); font-size: .85rem; }
+      .policy-shell > .policy-home { display: inline-flex; align-items: center; gap: 10px; min-height: 44px; margin-bottom: 16px; padding: 0; color: var(--text); font-size: 1rem; font-weight: 600; }
       .policy-home::before { content: "\2190"; font-size: 1.2rem; }
-      .policy-document { padding: clamp(24px, 6vw, 72px); border: 1px solid var(--line); border-radius: 18px; background: var(--surface); box-shadow: var(--shadow); }
-      .policy-kicker { display: flex; align-items: center; gap: 10px; margin-bottom: 26px; font-size: .75rem; text-transform: uppercase; letter-spacing: .15em; color: var(--accent); }
+      .policy-shell > .policy-document { padding: clamp(24px, 6vw, 72px); border-radius: 28px; background: var(--surface); }
+      .policy-kicker { display: flex; align-items: center; gap: 10px; margin-bottom: 26px; font-size: 1rem; font-weight: 600; color: var(--accent); }
       .policy-kicker svg { width: 30px; height: 30px; padding: 5px; border: 1px solid var(--line); border-radius: 7px; }
-      .policy-document h1 { max-width: none; font-family: Georgia, serif; font-weight: 400; font-size: clamp(2rem, 6vw, 3.7rem); line-height: 1.13; letter-spacing: -.035em; overflow-wrap: anywhere; }
+      .policy-document h1 { max-width: none; font-size: clamp(2rem, 5vw, 3.2rem); line-height: 1.13; overflow-wrap: anywhere; }
       .policy-document h2 { max-width: none; font-size: 1.2rem; line-height: 1.4; margin: 40px 0 14px; padding-top: 28px; border-top: 1px solid var(--line); letter-spacing: -.02em; scroll-margin-top: 24px; }
       .policy-document p { color: var(--text); font-size: 1rem; line-height: 1.85; margin: 12px 0; }
-      .policy-document .policy-date { display: inline-block; color: var(--muted); font-size: .8rem; margin: 22px 0 24px; padding: 7px 12px; background: var(--bg-accent); border-radius: 6px; }
+      .policy-document .policy-date { display: inline-block; color: var(--muted); font-size: 1rem; margin: 14px 0 0; }
       .policy-contents { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 28px; }
-      .policy-contents a { padding: 8px 12px; border: 1px solid var(--line); border-radius: 6px; font-size: .8rem; color: var(--text); text-decoration: none !important; }
-      .policy-contents a:hover { background: var(--bg-accent); }
-      .policy-footer { margin: 24px 0 0; text-align: center; font-size: .8rem; color: var(--muted); }
+      .policy-contents a { display: inline-flex; align-items: center; min-height: 44px; padding: 8px 14px; border-radius: 10px; background: var(--bg); font-size: .95rem; color: var(--text); text-decoration: none !important; }
+      .policy-contents a:hover { background: var(--aqua); }
+      .policy-shell > .policy-footer { margin: 24px 0 0; padding: 0; background: none; text-align: center; font-size: .95rem; color: var(--muted); }
       .policy-document a { text-decoration: underline; text-underline-offset: 4px; overflow-wrap: anywhere; }
       .policy-shell a:focus-visible { outline: 2px solid var(--accent); outline-offset: 5px; }
-      @media (max-width: 480px) { .policy-shell { padding-top: 20px; } .policy-document { border-radius: 12px; } .policy-document p { font-size: .95rem; } }
+      @media (max-width: 480px) { .policy-shell { padding-top: 20px; } .policy-shell > .policy-document { border-radius: 24px; } }
     </style>
     <link rel="canonical" href="https://abirhasan.dev/easypdf/privacy-policy/" />
     <meta property="og:type" content="website" />
@@ -73,6 +73,6 @@
       </article>
       <p class="policy-footer">EasyPDF · Android document reader</p>
     </main>
-    <script src="../../crisp.js" defer></script>
+    <script src="../../crisp.js?v=20261224" defer></script>
   </body>
 </html>
