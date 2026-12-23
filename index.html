@@ -3,34 +3,38 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Abir | Personal Profile</title>
+    <title>Abir Hasan | WordPress, Hosting Support &amp; App Builder</title>
     <meta
       name="description"
-      content="Personal profile website for Abir Hasan featuring work, career focus areas, and contact details."
+      content="Abir Hasan builds web apps and tools in Bangladesh, with years of technical support experience in WordPress, managed hosting and Linux servers."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=DM+Sans:wght@400;500;700&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=DM+Sans:wght@400;500;700&display=swap" media="print" onload="this.media='all'" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=DM+Sans:wght@400;500;700&display=swap" /></noscript>
     <link rel="stylesheet" href="./styles.css" />
     <link rel="canonical" href="https://abirhasan.dev/" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Abir Hasan" />
-    <meta property="og:title" content="Abir | Personal Profile" />
-    <meta property="og:description" content="Personal profile website for Abir Hasan featuring work, career focus areas, and contact details." />
+    <meta property="og:title" content="Abir Hasan | WordPress, Hosting Support &amp; App Builder" />
+    <meta property="og:description" content="Abir Hasan builds web apps and tools in Bangladesh, with years of technical support experience in WordPress, managed hosting and Linux servers." />
     <meta property="og:url" content="https://abirhasan.dev/" />
-    <meta name="twitter:card" content="summary" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","url":"https://abirhasan.dev/","name":"Abir | Personal Profile","description":"Personal profile website for Abir Hasan featuring work, career focus areas, and contact details.","mainEntity":{"@type":"Person","name":"Abir Hasan","url":"https://abirhasan.dev/","sameAs":["https://github.com/abirhasandipu","https://www.linkedin.com/in/md-abir-hasan-dipu-575b851b4/"]}}</script>
+    <meta property="og:image" content="https://abirhasan.dev/assets/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Abir Hasan: I build things, solve problems, and stay curious." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"ProfilePage","url":"https://abirhasan.dev/","name":"Abir Hasan | WordPress, Hosting Support & App Builder","description":"Abir Hasan builds web apps and tools in Bangladesh, with years of technical support experience in WordPress, managed hosting and Linux servers.","mainEntity":{"@type":"Person","@id":"https://abirhasan.dev/#person","name":"Abir Hasan","url":"https://abirhasan.dev/","address":{"@type":"PostalAddress","addressCountry":"BD"},"knowsAbout":["WordPress","Managed hosting","Linux server administration","Website migration","Software testing"],"sameAs":["https://github.com/abirhasandipu","https://www.linkedin.com/in/md-abir-hasan-dipu-575b851b4/"]}}</script>
     <link rel="icon" type="image/svg+xml" href="./assets/abir-hasan-logo.svg" />
+    <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
   </head>
   <body>
+    <a class="skip-link" href="#top">Skip to content</a>
     <div class="page-shell">
       <header class="site-header">
         <a class="brand" href="./index.html"><img class="brand-logo" src="./assets/abir-hasan-logo.svg" width="32" height="26" alt="" />Abir Hasan</a>
-        <nav class="nav">
-          <a href="./index.html">Home</a>
+        <nav class="nav" aria-label="Main navigation">
+          <a href="./index.html" aria-current="page">Home</a>
           <a href="./my-work.html">My Work</a>
           <a href="./services.html">Services</a>
           <a href="./blogs.html">Blogs</a>
@@ -72,6 +76,36 @@
               <li><span>Career Focus</span><strong>Managed hosting, WordPress, product quality</strong></li>
             </ul>
           </aside>
+        </section>
+
+        <section class="home-work" aria-labelledby="home-work-title">
+          <div class="section-heading">
+            <p class="eyebrow">Recent work</p>
+            <h2 id="home-work-title">Things I have built lately</h2>
+          </div>
+          <div class="cards">
+            <article class="work-card">
+              <a href="https://easyhosting.app/" target="_blank" rel="noreferrer">
+                <img src="./assets/work/easy-hosting-700.webp" srcset="./assets/work/easy-hosting-700.webp 700w, ./assets/work/easy-hosting.webp 1400w" sizes="(max-width:700px) calc(100vw - 34px), 360px" width="1400" height="1094" alt="Easy Hosting home page with VPS search and plans listed by price." loading="lazy" decoding="async" />
+                <span class="work-card-body"><span class="work-card-meta">Hosting comparison</span><strong>Easy Hosting <span aria-hidden="true">↗</span></strong><span>Compare VPS plans by real price, location and specs.</span></span>
+              </a>
+            </article>
+            <article class="work-card">
+              <a href="https://phonefinder.abirhasan.dev/" target="_blank" rel="noreferrer">
+                <img src="./assets/work/phone-finder-700.webp" srcset="./assets/work/phone-finder-700.webp 700w, ./assets/work/phone-finder.webp 1400w" sizes="(max-width:700px) calc(100vw - 34px), 360px" width="1400" height="1094" alt="Phone Finder home page with budget ranges and suggested phones." loading="lazy" decoding="async" />
+                <span class="work-card-body"><span class="work-card-meta">Price comparison</span><strong>Phone Finder <span aria-hidden="true">↗</span></strong><span>Mobile phone prices and comparison for Bangladesh.</span></span>
+              </a>
+            </article>
+            <article class="work-card">
+              <a href="https://games.abirhasan.dev/" target="_blank" rel="noreferrer">
+                <img src="./assets/work/pocket-arcade-700.webp" srcset="./assets/work/pocket-arcade-700.webp 700w, ./assets/work/pocket-arcade.webp 1400w" sizes="(max-width:700px) calc(100vw - 34px), 360px" width="1400" height="1094" alt="Pocket Arcade grid with CGPA Rush, Dig Deep, Hold the Line and Monsoon Runner." loading="lazy" decoding="async" />
+                <span class="work-card-body"><span class="work-card-meta">Browser games</span><strong>Pocket Arcade <span aria-hidden="true">↗</span></strong><span>Free browser games for phone or computer.</span></span>
+              </a>
+            </article>
+          </div>
+          <div class="section-actions">
+            <a class="button secondary" href="./my-work.html">See all projects</a>
+          </div>
         </section>
 
         <section class="about reveal" id="about">
@@ -174,7 +208,7 @@
       </footer>
     </div>
 
-    <script src="./script.js"></script>
+    <script src="./script.js" defer></script>
     <script src="./crisp.js" defer></script>
   </body>
 </html>

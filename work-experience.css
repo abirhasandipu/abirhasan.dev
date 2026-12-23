@@ -10,7 +10,6 @@
 }
 
 .cv-access { margin-top: 28px; }
-.cv-access button { cursor: pointer; font: inherit; }
 .cv-access [hidden] { display: none; }
 #cv-form { margin-top: 24px; max-width: 640px; }
 #cv-form label { display: block; font-weight: 700; }

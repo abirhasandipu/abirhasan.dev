@@ -3,29 +3,34 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Abir | Dhaka Metro Schedule</title>
+    <title>Dhaka Metro Schedule Web App | Abir Hasan</title>
     <meta
       name="description"
-      content="Project page for Dhaka Metro Schedule, a utility-focused transit timing web app."
+      content="Dhaka Metro Schedule is a web app by Abir Hasan for checking metro rail times in Dhaka, including first and last trains."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=DM+Sans:wght@400;500;700&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=DM+Sans:wght@400;500;700&display=swap" media="print" onload="this.media='all'" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=DM+Sans:wght@400;500;700&display=swap" /></noscript>
     <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./project-detail.css" />
     <link rel="canonical" href="https://abirhasan.dev/work-dhakamrttime.html" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Abir Hasan" />
-    <meta property="og:title" content="Abir | Dhaka Metro Schedule" />
-    <meta property="og:description" content="Project page for Dhaka Metro Schedule, a utility-focused transit timing web app." />
+    <meta property="og:title" content="Dhaka Metro Schedule Web App | Abir Hasan" />
+    <meta property="og:description" content="Dhaka Metro Schedule is a web app by Abir Hasan for checking metro rail times in Dhaka, including first and last trains." />
     <meta property="og:url" content="https://abirhasan.dev/work-dhakamrttime.html" />
-    <meta name="twitter:card" content="summary" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","url":"https://abirhasan.dev/work-dhakamrttime.html","name":"Abir | Dhaka Metro Schedule","description":"Project page for Dhaka Metro Schedule, a utility-focused transit timing web app."}</script>
+    <meta property="og:image" content="https://abirhasan.dev/assets/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Abir Hasan: I build things, solve problems, and stay curious." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","url":"https://abirhasan.dev/work-dhakamrttime.html","name":"Dhaka Metro Schedule Web App | Abir Hasan","description":"Dhaka Metro Schedule is a web app by Abir Hasan for checking metro rail times in Dhaka, including first and last trains."}</script>
     <link rel="icon" type="image/svg+xml" href="./assets/abir-hasan-logo.svg" />
+    <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
   </head>
   <body>
+    <a class="skip-link" href="#main">Skip to content</a>
     <div class="page-shell">
       <header class="site-header">
         <a class="brand" href="./index.html"><img class="brand-logo" src="./assets/abir-hasan-logo.svg" width="32" height="26" alt="" />Abir Hasan</a>
@@ -40,22 +45,22 @@
         </nav>
       </header>
 
-      <main>
+      <main id="main">
         <section class="project-detail-hero reveal">
           <div class="section-heading">
             <p class="eyebrow">Project Detail</p>
             <h1>Dhaka Metro Schedule</h1>
           </div>
           <p class="hero-text">
-            A utility-focused web app designed to make Dhaka Metro route timing
-            information faster to check, easier to understand, and more useful
-            in everyday travel planning.
+            A web app for checking Dhaka Metro times. Pick a direction on MRT
+            Line 6 and see the first train, the last train, and how often
+            trains leave through the day.
           </p>
           <div class="blog-tags" aria-label="Tech stack">
-            <span class="blog-tag">HTML</span>
-            <span class="blog-tag">CSS</span>
+            <span class="blog-tag">PHP</span>
+            <span class="blog-tag">MySQL</span>
             <span class="blog-tag">JavaScript</span>
-            <span class="blog-tag">Product Design</span>
+            <span class="blog-tag">CSS</span>
           </div>
           <div class="project-actions">
             <a class="button primary" href="https://dhakamrttime.com" target="_blank" rel="noreferrer">Live Site</a>
@@ -66,47 +71,37 @@
         <section class="project-detail-section reveal">
           <div class="section-heading">
             <p class="eyebrow">Preview</p>
-            <h2>Recorded interaction preview and supporting screens.</h2>
+            <h2>The schedule on desktop and mobile.</h2>
           </div>
-          <div class="project-media project-media-split">
-            <div class="project-featured project-featured-real">
-              <img
-                class="project-real-media"
-                src="./assets/work/dhakamrttime-demo.gif"
-                alt="Recorded demo of Dhaka Metro Schedule"
-              />
-            </div>
-            <div class="project-shot-grid">
-              <img
-                class="project-real-media"
-                src="./assets/work/dhaka-mrt-time.svg"
-                alt="DhakaMRTTime placeholder screen one"
-              />
-              <div class="placeholder-frame placeholder-shot">
-                <span class="placeholder-label">Screenshot 02</span>
-              </div>
-              <div class="placeholder-frame placeholder-shot">
-                <span class="placeholder-label">Screenshot 03</span>
-              </div>
-              <div class="placeholder-frame placeholder-shot">
-                <span class="placeholder-label">Screenshot 04</span>
-              </div>
-            </div>
+          <div class="project-shots">
+            <figure>
+              <img src="./assets/work/dhaka-metro-desktop.webp" width="1400" height="1094" alt="Dhaka MRT Time on desktop, showing the MRT Line 6 schedule with route direction and first and last train times" decoding="async" />
+              <figcaption>Desktop</figcaption>
+            </figure>
+            <figure class="project-shot-mobile">
+              <img src="./assets/work/dhaka-metro-mobile.webp" width="780" height="1688" alt="Dhaka MRT Time on a phone, showing the MRT Line 6 schedule" loading="lazy" decoding="async" />
+              <figcaption>Mobile</figcaption>
+            </figure>
           </div>
         </section>
 
         <section class="project-detail-section reveal">
-          <div class="project-copy">
+          <div class="section-heading">
+            <p class="eyebrow">What it does</p>
+            <h2>Quick answers before you leave for the station.</h2>
+          </div>
+          <div class="about-grid">
             <p>
-              Dhaka Metro Schedule focuses on a simple but high-value task:
-              reducing the effort needed to check current route schedules. The
-              product direction emphasizes clarity, speed, and a clean
-              interface that works well across devices.
+              It answers the questions people have before a metro trip:
+              is the service running, when is the next train, and when is the
+              last one. It picks the right timetable for the day, including
+              Fridays and public holidays, and works in Bangla and English.
             </p>
             <p>
-              The current portfolio presentation uses a real recorded GIF for
-              the main preview and leaves room for additional screenshots,
-              walkthrough visuals, or a future case study section.
+              It also has a metro fare calculator, a Dhaka bus fare search, a
+              journey planner, station guides, and a route map. The times come
+              from a stored timetable, not live train tracking, and the site is
+              independent of the metro operator.
             </p>
           </div>
         </section>
@@ -122,7 +117,7 @@
       </footer>
     </div>
 
-    <script src="./script.js"></script>
+    <script src="./script.js" defer></script>
     <script src="./crisp.js" defer></script>
   </body>
 </html>

@@ -3,29 +3,34 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Abir | GoldPrice Checker</title>
+    <title>GoldPrice Checker for Bangladesh | Abir Hasan</title>
     <meta
       name="description"
-      content="Project page for GoldPrice Checker, a concept for presenting gold price information more clearly."
+      content="GoldPrice Checker is a web app by Abir Hasan for checking gold prices in Bangladesh, with price history and a calculator."
     />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=DM+Sans:wght@400;500;700&display=swap"
-      rel="stylesheet"
-    />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=DM+Sans:wght@400;500;700&display=swap" media="print" onload="this.media='all'" />
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=DM+Sans:wght@400;500;700&display=swap" /></noscript>
     <link rel="stylesheet" href="./styles.css" />
+    <link rel="stylesheet" href="./project-detail.css" />
     <link rel="canonical" href="https://abirhasan.dev/work-goldpricebd.html" />
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Abir Hasan" />
-    <meta property="og:title" content="Abir | GoldPrice Checker" />
-    <meta property="og:description" content="Project page for GoldPrice Checker, a concept for presenting gold price information more clearly." />
+    <meta property="og:title" content="GoldPrice Checker for Bangladesh | Abir Hasan" />
+    <meta property="og:description" content="GoldPrice Checker is a web app by Abir Hasan for checking gold prices in Bangladesh, with price history and a calculator." />
     <meta property="og:url" content="https://abirhasan.dev/work-goldpricebd.html" />
-    <meta name="twitter:card" content="summary" />
-    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","url":"https://abirhasan.dev/work-goldpricebd.html","name":"Abir | GoldPrice Checker","description":"Project page for GoldPrice Checker, a concept for presenting gold price information more clearly."}</script>
+    <meta property="og:image" content="https://abirhasan.dev/assets/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Abir Hasan: I build things, solve problems, and stay curious." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","url":"https://abirhasan.dev/work-goldpricebd.html","name":"GoldPrice Checker for Bangladesh | Abir Hasan","description":"GoldPrice Checker is a web app by Abir Hasan for checking gold prices in Bangladesh, with price history and a calculator."}</script>
     <link rel="icon" type="image/svg+xml" href="./assets/abir-hasan-logo.svg" />
+    <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png" />
   </head>
   <body>
+    <a class="skip-link" href="#main">Skip to content</a>
     <div class="page-shell">
       <header class="site-header">
         <a class="brand" href="./index.html"><img class="brand-logo" src="./assets/abir-hasan-logo.svg" width="32" height="26" alt="" />Abir Hasan</a>
@@ -40,21 +45,22 @@
         </nav>
       </header>
 
-      <main>
+      <main id="main">
         <section class="project-detail-hero reveal">
           <div class="section-heading">
             <p class="eyebrow">Project Detail</p>
             <h1>GoldPrice Checker</h1>
           </div>
           <p class="hero-text">
-            A web app focused on presenting gold price information in
-            a cleaner, easier-to-read format for everyday users.
+            A web app for checking gold prices in Bangladesh. It shows the
+            latest local market rates for 22K, 21K, 18K, and traditional gold,
+            per gram and per vori.
           </p>
           <div class="blog-tags" aria-label="Tech stack">
-            <span class="blog-tag">React</span>
-            <span class="blog-tag">API Data</span>
-            <span class="blog-tag">UI Design</span>
-            <span class="blog-tag">Responsive Web</span>
+            <span class="blog-tag">PHP</span>
+            <span class="blog-tag">JavaScript</span>
+            <span class="blog-tag">Tailwind CSS</span>
+            <span class="blog-tag">Chart.js</span>
           </div>
           <div class="project-actions">
             <a class="button primary" href="https://uptodategoldprice.com/" target="_blank" rel="noreferrer">Live Site</a>
@@ -65,35 +71,37 @@
         <section class="project-detail-section reveal">
           <div class="section-heading">
             <p class="eyebrow">Preview</p>
-            <h2>Portrait-oriented product views for a clean market-data experience.</h2>
+            <h2>Gold rates on desktop and mobile.</h2>
           </div>
-          <div class="project-portrait-row">
-            <div class="placeholder-frame placeholder-portrait featured-portrait">
-              <span class="placeholder-label">GIF / Video Preview</span>
-            </div>
-            <img
-              class="project-real-media portrait-media"
-              src="./assets/work/uptodate-goldprice-preview.png"
-              alt="GoldPrice Checker dashboard with gold rates and price history"
-            />
-            <div class="placeholder-frame placeholder-portrait">
-              <span class="placeholder-label">Screenshot 02</span>
-            </div>
+          <div class="project-shots">
+            <figure>
+              <img src="./assets/work/goldprice-desktop.webp" width="1400" height="1094" alt="Uptodate Gold Price on desktop, showing Bangladesh gold rates by karat" decoding="async" />
+              <figcaption>Desktop</figcaption>
+            </figure>
+            <figure class="project-shot-mobile">
+              <img src="./assets/work/goldprice-mobile.webp" width="780" height="1688" alt="Uptodate Gold Price on a phone, showing Bangladesh gold rates by karat" loading="lazy" decoding="async" />
+              <figcaption>Mobile</figcaption>
+            </figure>
           </div>
         </section>
 
         <section class="project-detail-section reveal">
-          <div class="project-copy">
+          <div class="section-heading">
+            <p class="eyebrow">What it does</p>
+            <h2>Today’s rate, the history, and the math.</h2>
+          </div>
+          <div class="about-grid">
             <p>
-              GoldPrice Checker explores how financial information can feel more
-              understandable through strong hierarchy, clean typography, and a
-              quieter visual system. The interface is aimed at clarity rather
-              than data overload.
+              The current rate is the first thing you see. Below it,
+              a price history chart shows how rates have moved, and a calculator
+              works from a weight or a budget, with making charge and VAT if you
+              want to add them.
             </p>
             <p>
-              This individual project page is ready for real screenshots, a
-              product explanation, and a deeper breakdown of the interface or
-              data presentation approach when you want to expand it.
+              Prices are collected automatically from local market sources and
+              checked before they are published, so incomplete or unusual data
+              does not replace the last verified rate. The site works in Bangla
+              and English, with optional browser alerts when the price changes.
             </p>
           </div>
         </section>
@@ -109,7 +117,7 @@
       </footer>
     </div>
 
-    <script src="./script.js"></script>
+    <script src="./script.js" defer></script>
     <script src="./crisp.js" defer></script>
   </body>
 </html>

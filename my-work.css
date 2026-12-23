@@ -11,7 +11,7 @@ a.portfolio-art { transition: background-color .2s; }
 a.portfolio-art:hover { color: #1d3557; background-color: #a8dadc77; }
 .portfolio-art:focus-visible { outline-offset: -5px; }
 .portfolio-body { display: flex; flex-direction: column; align-items: flex-start; gap: 18px; padding: 30px; }
-.portfolio-body h2 { max-width: none; font-size: clamp(1.45rem,2.6vw,2rem); }
+.portfolio-body h3 { max-width: none; font-size: clamp(1.45rem,2.6vw,2rem); }
 .project-title-icon { display: flex; align-items: center; gap: 12px; }
 .project-logo, .platform-icon { flex: 0 0 40px; width: 40px; height: 40px; border-radius: 10px; }
 .project-logo { object-fit: contain; background: rgba(255,255,255,.7); }
@@ -25,16 +25,16 @@ a.portfolio-art:hover { color: #1d3557; background-color: #a8dadc77; }
 .portfolio-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; color: var(--muted); font-size: .7rem; line-height: 1.6; }
 .project-status { padding: 5px 10px; border: 1px solid #1d355722; background: #a8dadc55; border-radius: 999px; color: var(--text); }
 .portfolio-links { display: flex; flex-wrap: wrap; gap: 14px 24px; align-items: center; padding-top: 10px; margin-top: auto; font-size: .84rem; font-weight: 600; }
-.portfolio-links a { text-decoration: underline; text-underline-offset: 5px; }
+.portfolio-links a { padding: 8px 0; text-decoration: underline; text-underline-offset: 5px; }
 .release-note { font-size: .75rem; color: var(--muted); font-weight: 400; }
 .extension-detail { display: flex; align-items: flex-start; gap: 14px; width: 100%; border-top: 1px solid var(--line); padding-top: 20px; }
-.extension-detail h3 { font-size: 1rem; margin-bottom: 6px; }
+.extension-detail h4 { font-size: 1rem; margin-bottom: 6px; }
 .extension-detail p { font-size: .84rem; }
 .extension-detail a { display: inline-block; margin-top: 10px; font-size: .8rem; text-decoration: underline; text-underline-offset: 4px; }
 .art-wordmark { position: relative; font-family: "Space Grotesk",sans-serif; font-size: clamp(1.8rem,3.2vw,2.8rem); line-height: 1.1; letter-spacing: -.06em; overflow-wrap: anywhere; }
 .art-dot { color: #e63946; }
 .art-caption { position: absolute; bottom: 22px; left: 36px; font-size: .7rem; letter-spacing: .02em; }
-.pdf-art { min-height: 340px; align-items: center; background: radial-gradient(ellipse at center,#a8dadc99,transparent 70%); }
+.pdf-art { min-height: 270px; align-items: center; background: radial-gradient(ellipse at center,#a8dadc99,transparent 70%); }
 .pdf-sheet { display: grid; align-content: center; gap: 14px; width: 145px; height: 190px; padding: 25px; border: 1px solid #fff; background: #ffffffab; border-radius: 12px; box-shadow: 12px 18px 40px #1d355714; transform: rotate(-8deg); }
 .pdf-label { color: #e63946; font-family: "Space Grotesk",sans-serif; font-size: 2rem; font-weight: 700; letter-spacing: -.04em; }
 .pdf-line { height: 5px; background: #1d355722; border-radius: 9px; }
@@ -56,6 +56,10 @@ a.server-art:hover { background: #27476d; color: #f1faee; }
 .extension-window { width: min(240px,100%); border: 1px solid #fff; border-radius: 12px; padding: 12px 20px 20px; background: #ffffff88; transform: rotate(3deg); box-shadow: var(--shadow); }
 .extension-window > span { display: block; font-size: .5rem; color: #e63946; padding-bottom: 14px; }
 .extension-window strong { font: 500 1.6rem/1.15 "Space Grotesk",sans-serif; letter-spacing: -.04em; }
+.portfolio-group { display: grid; gap: 24px; padding-top: 12px; }
+.portfolio-group + .portfolio-group { padding-top: 32px; }
+.portfolio-phone { align-items: center; padding: 24px 24px 0; background: #a8dadc44; }
+.portfolio-phone img { width: min(230px,100%); height: auto; min-height: 100%; border: 1px solid var(--line); border-radius: 18px 18px 0 0; }
 .portfolio-outro { padding: 40px 0 16px; border-top: 1px solid var(--line); }
 .upcoming-art { background: radial-gradient(ellipse at 75% 25%, #a8dadc88, transparent 65%), #ffffff33; }
 .upcoming-art-alt { background: radial-gradient(ellipse at 25% 75%, #a8dadc88, transparent 65%), #ffffff33; }

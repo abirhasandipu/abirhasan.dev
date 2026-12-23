@@ -1,0 +1,9 @@
+/* Columns follow the screenshot ratios (1.28 and 390/844) so both shots end at the same height. */
+.project-shots { display:grid; grid-template-columns:minmax(0,1.28fr) minmax(0,.464fr); gap:24px; align-items:start; }
+.project-shots figure { margin:0; min-width:0; }
+.project-shots img { display:block; width:100%; height:auto; border:1px solid var(--line); border-radius:16px; box-shadow:var(--shadow); }
+.project-shots figcaption { margin-top:12px; font-size:.78rem; color:var(--muted); }
+@media (max-width:680px) {
+  .project-shots { grid-template-columns:1fr; gap:28px; }
+  .project-shots .project-shot-mobile { width:min(100%,280px); margin-inline:auto; }
+}
