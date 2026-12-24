@@ -37,8 +37,8 @@
     const zone=(y0,y1,want,gap,far,op)=>{let n=0;for(let i=0;i<want*60&&n<want;i++){const z=(small?34:52)+rnd()*(small?8:16),x=10+rnd()*(W-z-20),y=y0+rnd()*(y1-y0-z);if(!free(x,y,z,gap,far))continue;
       if(!bag.length)bag=keys.slice().sort(()=>rnd()-.5);const k=bag.pop();put.push([x,y]);n++;
       html+=`<svg viewBox="0 0 80 80" width="${z.toFixed(0)}" height="${z.toFixed(0)}" style="left:${x.toFixed(0)}px;top:${y.toFixed(0)}px;opacity:${op};transform:rotate(${(rnd()*20-10).toFixed(0)}deg)">${D[k]}</svg>`}};
-    zone(12,first,small?2:6,small?9:20,small?140:165,1);
-    for(let y=first;y<H-200;y+=700)zone(y,Math.min(H,y+700),small?1:2,small?9:20,260,.85);
+    zone(12,first,small?2:6,small?9:20,small?140:165,.6);
+    for(let y=first;y<H-200;y+=700)zone(y,Math.min(H,y+700),small?1:2,small?9:20,260,.5);
     layer.innerHTML=html;
   }
   addEventListener('load',()=>{place();document.fonts?.ready.then(()=>{sig='';place()});new ResizeObserver(()=>{clearTimeout(place.t);place.t=setTimeout(place,200)}).observe(main)});
