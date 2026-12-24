@@ -1,0 +1,45 @@
+/* Small background drawings, placed only where the page is empty. */
+(() => {
+  const N='#1b2f4d',T='#7cc9c2',L='#cfe9e6',R='#e0525c',C='#fffaf0',Y='#f3b94d';
+  const D={
+    coffee:`<ellipse cx="36" cy="66" rx="27" ry="6" fill="${T}"/><path fill="${C}" d="M15 32h38l-3 26c-.6 5-4 8-9 8H27c-5 0-8.4-3-9-8z"/><path fill="${R}" stroke="none" d="M16 38h36l-.8 7H16.800z"/><path d="M15 32h38l-3 26c-.6 5-4 8-9 8H27c-5 0-8.4-3-9-8z"/><path d="M52 38c10-3 14 3 12 9s-8 9-14 8"/><ellipse cx="34" cy="32" rx="19" ry="5" fill="#7a4a35"/><path stroke="${T}" d="M28 23c-5-5 4-8 0-15M40 23c-5-5 4-8 0-15"/>`,
+    vinyl:`<circle cx="37" cy="42" r="28" fill="${N}"/><path stroke="#6f83a0" stroke-width="1.6" d="M18 36a20 20 0 0 1 13-13M56 48a20 20 0 0 1-13 13M23 38a15 15 0 0 1 10-10M51 46a15 15 0 0 1-10 10"/><circle cx="37" cy="42" r="10" fill="${R}"/><circle cx="37" cy="42" r="2" fill="${C}" stroke="none"/><path d="M68 8l-3 26-12 10"/><circle cx="68" cy="9" r="5" fill="${T}"/><path stroke-width="5" d="M55 42l-4 4"/>`,
+    atom:`<circle cx="40" cy="40" r="26" fill="${L}" stroke="none"/><g stroke="${N}"><ellipse cx="40" cy="40" rx="33" ry="12"/><ellipse cx="40" cy="40" rx="33" ry="12" transform="rotate(60 40 40)"/><ellipse cx="40" cy="40" rx="33" ry="12" transform="rotate(120 40 40)"/></g><circle cx="40" cy="40" r="6.5" fill="${R}"/><circle cx="73" cy="40" r="4" fill="${T}"/><circle cx="23.5" cy="11.4" r="4" fill="${T}"/><circle cx="23.5" cy="68.6" r="4" fill="${T}"/>`,
+    server:`<path fill="${L}" d="M14 12h46a5 5 0 0 1 5 5v46a5 5 0 0 1-5 5H14a5 5 0 0 1-5-5V17a5 5 0 0 1 5-5z"/><path fill="${N}" d="M15 18h44v12H15zM15 34h44v12H15zM15 50h44v12H15z"/><path stroke="${T}" d="M35 24h17M35 40h17M35 56h11"/><g stroke="none"><circle cx="22" cy="24" r="2.6" fill="${R}"/><circle cx="22" cy="40" r="2.6" fill="${T}"/><circle cx="22" cy="56" r="2.6" fill="${T}"/></g><path d="M17 68v5M57 68v5"/>`,
+    laptop:`<path fill="${N}" d="M16 14h48a4 4 0 0 1 4 4v34H12V18a4 4 0 0 1 4-4z"/><path stroke="${R}" d="M22 24l7 6-7 6"/><path stroke="${T}" d="M34 37h13M35 25h20"/><path stroke="${C}" d="M35 31h9"/><path fill="${C}" d="M12 52h56l8 11c1 2 0 4-3 4H7c-3 0-4-2-3-4z"/><path d="M33 58h14"/>`,
+    pad:`<path fill="${T}" d="M23 24h34c11 0 17 13 18 27 .8 11-9 14-15 6l-6-8H26l-6 8c-6 8-15.8 5-15-6 1-14 7-27 18-27z"/><path fill="${C}" d="M21 31h6v5h5v6h-5v5h-6v-5h-5v-6h5z"/><circle cx="54" cy="33" r="3.6" fill="${R}"/><circle cx="61" cy="40" r="3.6" fill="${Y}"/><path d="M37 33h6M40 24v-5c0-5 8-3 8-9"/>`,
+    headset:`<path stroke-width="7" d="M16 46v-8a24 24 0 0 1 48 0v8"/><path stroke="${T}" stroke-width="2.6" d="M16.5 34a24 24 0 0 1 47 0"/><rect x="8" y="40" width="15" height="25" rx="7" fill="${R}"/><rect x="57" y="40" width="15" height="25" rx="7" fill="${R}"/><path d="M65 65c0 7-7 9-17 9"/><rect x="38" y="70" width="12" height="7" rx="3.5" fill="${N}"/>`,
+    metro:`<path fill="${C}" d="M27 8h26c10 0 14 8 14 18v28c0 6-4 9-9 9H22c-5 0-9-3-9-9V26c0-10 4-18 14-18z"/><path fill="${N}" d="M20 23c0-3 2-5 5-5h30c3 0 5 2 5 5v14H20z"/><path stroke="${T}" d="M27 31l6-7M35 32l6-7"/><path fill="${T}" stroke="none" d="M14.5 43h51v7h-51z"/><path fill="${R}" stroke="none" d="M14.5 50h51v3h-51z"/><path d="M27 8h26c10 0 14 8 14 18v28c0 6-4 9-9 9H22c-5 0-9-3-9-9V26c0-10 4-18 14-18z"/><circle cx="23" cy="57.5" r="2.5" fill="${Y}" stroke-width="1.6"/><circle cx="57" cy="57.5" r="2.5" fill="${Y}" stroke-width="1.6"/><path d="M34 12.500h12M25 64l-9 12M55 64l9 12M22 70h36"/>`,
+    rickshaw:`<path fill="${R}" d="M12 38c-1-17 8-27 24-27 4 0 5 3 3 6-5 6-6 13-5 21z"/><path stroke="${Y}" d="M19 36c0-9 4-15 11-18"/><path fill="${T}" d="M10 38h30l-3 14H15z"/><path stroke="${C}" d="M18 45h14"/><path d="M37 50l14-6h11M62 34l-4 10 8 14M56 33h8"/><path fill="${N}" d="M45 38h10l-2 4h-6z"/><path d="M50 42l2 16h14"/><g fill="${L}"><circle cx="24" cy="59" r="12"/><circle cx="66" cy="60" r="10.5"/></g><path stroke-width="1.5" d="M24 47v24M12 59h24M15.5 50.500l17 17M32.5 50.500l-17 17M66 49.500v21M55.5 60h21M58.6 52.600l14.8 14.800M73.4 52.600L58.6 67.4"/><circle cx="24" cy="59" r="2.5" fill="${R}"/><circle cx="66" cy="60" r="2.5" fill="${R}"/>`,
+    planet:`<circle cx="40" cy="40" r="20" fill="${T}"/><path fill="${L}" stroke="none" d="M24 31c8 4 20 3 28-6-8-7-22-6-28 6z"/><path stroke="${C}" d="M27 47c8 4 18 3 27-3"/><circle cx="40" cy="40" r="20"/><path stroke="${N}" stroke-width="8" d="M22 48c-12 8-17 14-15 17 4 5 24-4 40-17S74 20 71 15c-2-3-9-1-18 4"/><path stroke="${R}" stroke-width="3.4" d="M22 48c-12 8-17 14-15 17 4 5 24-4 40-17S74 20 71 15c-2-3-9-1-18 4"/><path stroke="${Y}" d="M14 16v8M10 20h8M66 60v6M63 63h6"/>`,
+    gears:`<path fill="${T}" d="M47.5 29.9L53.7 30.2L53.7 37.8L47.5 38.1L45.6 42.8L49.7 47.4L44.4 52.7L39.8 48.6L35.1 50.5L34.8 56.7L27.2 56.7L26.9 50.5L22.2 48.6L17.6 52.7L12.3 47.4L16.4 42.8L14.5 38.1L8.3 37.8L8.3 30.2L14.5 29.9L16.4 25.2L12.3 20.6L17.6 15.3L22.2 19.4L26.9 17.5L27.2 11.3L34.8 11.3L35.1 17.5L39.8 19.4L44.4 15.3L49.7 20.6L45.6 25.2z"/><circle cx="31" cy="34" r="7.5" fill="${C}"/><path fill="${R}" d="M70.1 55.1L75.2 55.1L75.2 60.9L70.1 60.9L68.5 64.1L71.8 68.1L67.2 71.7L64.0 67.7L60.6 68.5L59.4 73.5L53.8 72.2L54.9 67.2L52.2 65.0L47.5 67.2L45.0 62.0L49.7 59.8L49.7 56.2L45.0 54.0L47.5 48.8L52.2 51.0L54.9 48.8L53.8 43.8L59.4 42.5L60.6 47.5L64.0 48.3L67.2 44.3L71.8 47.9L68.5 51.9z"/><circle cx="60" cy="58" r="4.5" fill="${C}"/>`,
+    cloud:`<path fill="${C}" d="M22 54a14 14 0 0 1-1-28 19 19 0 0 1 36-3 15.5 15.5 0 0 1 1 31z"/><path stroke="${L}" stroke-width="4" d="M20 47h34"/><path stroke="${R}" stroke-width="3.6" d="M33 70V40M26 47l7-7 7 7"/><path stroke="${T}" stroke-width="3.6" d="M49 42v28M42 63l7 7 7-7"/>`,
+    letter:`<path fill="${L}" d="M18 10h44a8 8 0 0 1 8 8v34a8 8 0 0 1-8 8H38L25 72V60h-7a8 8 0 0 1-8-8V18a8 8 0 0 1 8-8z"/><text x="40" y="47" text-anchor="middle" font-size="35" font-weight="600" font-family="'Kohinoor Bangla','Bangla Sangam MN','Noto Sans Bengali','Nirmala UI',sans-serif" fill="${R}" stroke="none">অ</text>`
+  };
+  const keys=Object.keys(D),main=document.querySelector('main');if(!main)return;
+  const css=document.createElement('style');
+  css.textContent='main>.doodles.doodles{position:absolute;inset:0;width:auto;max-width:none;margin:0;padding:0;border:0;border-radius:0;background:none;overflow:hidden;pointer-events:none;z-index:0}.doodles svg{position:absolute;overflow:visible;fill:none;stroke:#1b2f4d;stroke-width:2.6;stroke-linecap:round;stroke-linejoin:round}main{position:relative}@media print{.doodles{display:none}}';
+  document.head.append(css);
+  const layer=document.createElement('div');layer.className='doodles';layer.setAttribute('aria-hidden','true');main.append(layer);
+  let sig='';
+  function place(){
+    const m=main.getBoundingClientRect(),W=m.width,H=m.height;const s=Math.round(W)+'x'+Math.round(H/30);if(s===sig)return;sig=s;
+    let seed=[...location.pathname].reduce((a,c)=>(a*31+c.charCodeAt(0))>>>0,7);const rnd=()=>((seed=(seed*1664525+1013904223)>>>0)/4294967296);
+    // everything already on the page is an obstacle
+    const boxes=[],add=r=>{if(r.width>1&&r.height>1)boxes.push([r.left-m.left,r.top-m.top,r.right-m.left,r.bottom-m.top])};
+    const w=document.createTreeWalker(main,NodeFilter.SHOW_TEXT);
+    while(w.nextNode()){if(!w.currentNode.data.trim()||layer.contains(w.currentNode))continue;const g=document.createRange();g.selectNodeContents(w.currentNode);for(const r of g.getClientRects())add(r)}
+    main.querySelectorAll('img,video,audio,iframe,input,textarea,select,button,.button,.panel,.blog-tag,summary').forEach(e=>add(e.getBoundingClientRect()));
+    main.querySelectorAll('*').forEach(e=>{const c=getComputedStyle(e);if(parseFloat(c.borderTopWidth)&&!layer.contains(e)){const r=e.getBoundingClientRect();boxes.push([r.left-m.left,r.top-m.top,r.right-m.left,r.top-m.top+1])}});
+    const first=main.firstElementChild.getBoundingClientRect().bottom-m.top;
+    const small=W<700,put=[];let html='',bag=[];
+    const free=(x,y,z,gap,far)=>!boxes.some(b=>x<b[2]+gap&&x+z>b[0]-gap&&y<b[3]+gap&&y+z>b[1]-gap)&&!put.some(p=>Math.hypot(p[0]-x,p[1]-y)<far)&&!(y<first+34&&y+z>first-34);
+    const zone=(y0,y1,want,gap,far,op)=>{let n=0;for(let i=0;i<want*60&&n<want;i++){const z=(small?34:52)+rnd()*(small?8:16),x=10+rnd()*(W-z-20),y=y0+rnd()*(y1-y0-z);if(!free(x,y,z,gap,far))continue;
+      if(!bag.length)bag=keys.slice().sort(()=>rnd()-.5);const k=bag.pop();put.push([x,y]);n++;
+      html+=`<svg viewBox="0 0 80 80" width="${z.toFixed(0)}" height="${z.toFixed(0)}" style="left:${x.toFixed(0)}px;top:${y.toFixed(0)}px;opacity:${op};transform:rotate(${(rnd()*20-10).toFixed(0)}deg)">${D[k]}</svg>`}};
+    zone(12,first,small?2:6,small?9:20,small?140:165,1);
+    for(let y=first;y<H-200;y+=700)zone(y,Math.min(H,y+700),small?1:2,small?9:20,260,.85);
+    layer.innerHTML=html;
+  }
+  addEventListener('load',()=>{place();document.fonts?.ready.then(()=>{sig='';place()});new ResizeObserver(()=>{clearTimeout(place.t);place.t=setTimeout(place,200)}).observe(main)});
+})();
