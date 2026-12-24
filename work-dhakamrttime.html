@@ -13,7 +13,7 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..700&display=swap" media="print" onload="this.media='all'" />
     <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400..700&display=swap" /></noscript>
     <link rel="stylesheet" href="./styles.css?v=20261224" />
-    <link rel="stylesheet" href="./project-detail.css?v=20261224" />
+    <link rel="stylesheet" href="./project-detail.css?v=20261225" />
     <meta name="theme-color" content="#eff7eb" />
     <link rel="canonical" href="https://abirhasan.dev/work-dhakamrttime.html" />
     <meta property="og:type" content="website" />
@@ -48,62 +48,104 @@
 
       <main id="main">
         <section class="project-detail-hero reveal">
-          <div class="section-heading">
-            <p class="eyebrow">Project Detail</p>
-            <h1>Dhaka Metro Schedule</h1>
+          <div class="project-hero-copy">
+            <div class="section-heading">
+              <p class="eyebrow">Project detail</p>
+              <h1>Dhaka Metro Schedule</h1>
+            </div>
+            <p class="hero-text">A web app for checking Dhaka Metro times. Pick a direction on MRT Line 6 and see the first train, the last train and how often trains leave.</p>
+            <div class="project-actions">
+              <a class="button primary" href="https://dhakamrttime.com" target="_blank" rel="noreferrer">Live site</a>
+              <a class="button secondary" href="./my-work.html">Back to My Work</a>
+            </div>
           </div>
-          <p class="hero-text">
-            A web app for checking Dhaka Metro times. Pick a direction on MRT
-            Line 6 and see the first train, the last train, and how often
-            trains leave through the day.
-          </p>
-          <div class="blog-tags" aria-label="Tech stack">
-            <span class="blog-tag">PHP</span>
-            <span class="blog-tag">MySQL</span>
-            <span class="blog-tag">JavaScript</span>
-            <span class="blog-tag">CSS</span>
-          </div>
-          <div class="project-actions">
-            <a class="button primary" href="https://dhakamrttime.com" target="_blank" rel="noreferrer">Live Site</a>
-            <a class="button secondary" href="./my-work.html">Back to My Work</a>
-          </div>
+          <figure class="project-video">
+            <video controls muted playsinline preload="none" width="1280" height="800" poster="./assets/work/dhaka-metro/walkthrough-poster.webp" aria-label="Dhaka Metro Schedule walkthrough: switching direction, checking a fare, the route map and the journey planner">
+              <source src="./assets/work/dhaka-metro/walkthrough.mp4" type="video/mp4" />
+            </video>
+            <figcaption>A 23-second walkthrough of times, fares and the map. No sound.</figcaption>
+          </figure>
+          <dl class="project-facts">
+            <div><dt>Date</dt><dd>April 2026</dd></div>
+            <div><dt>Type</dt><dd>Web app</dd></div>
+            <div><dt>Languages</dt><dd>Bangla and English</dd></div>
+            <div><dt>Built with</dt><dd>PHP, MySQL, JavaScript</dd></div>
+          </dl>
         </section>
 
         <section class="project-detail-section reveal">
           <div class="section-heading">
-            <p class="eyebrow">Preview</p>
-            <h2>The schedule on desktop and mobile.</h2>
-          </div>
-          <div class="project-shots">
-            <figure>
-              <img src="./assets/work/dhaka-metro-desktop.webp" width="1400" height="1094" alt="Dhaka MRT Time on desktop, showing the MRT Line 6 schedule with route direction and first and last train times" decoding="async" />
-              <figcaption>Desktop</figcaption>
-            </figure>
-            <figure class="project-shot-mobile">
-              <img src="./assets/work/dhaka-metro-mobile.webp" width="780" height="1688" alt="Dhaka MRT Time on a phone, showing the MRT Line 6 schedule" loading="lazy" decoding="async" />
-              <figcaption>Mobile</figcaption>
-            </figure>
-          </div>
-        </section>
-
-        <section class="project-detail-section reveal">
-          <div class="section-heading">
-            <p class="eyebrow">What it does</p>
-            <h2>Quick answers before you leave for the station.</h2>
+            <h2>Why it exists</h2>
           </div>
           <div class="about-grid">
-            <p>
-              It answers the questions people have before a metro trip:
-              is the service running, when is the next train, and when is the
-              last one. It picks the right timetable for the day, including
-              Fridays and public holidays, and works in Bangla and English.
-            </p>
-            <p>
-              It also has a metro fare calculator, a Dhaka bus fare search, a
-              journey planner, station guides, and a route map. The times come
-              from a stored timetable, not live train tracking, and the site is
-              independent of the metro operator.
-            </p>
+            <p>Before a metro trip you want quick answers: is it running, when is the next train, and when is the last one?</p>
+            <p>This site answers those first. It picks the right timetable for the day, including Fridays and public holidays.</p>
+          </div>
+        </section>
+
+        <section class="project-detail-section reveal">
+          <div class="section-heading">
+            <h2>What it does</h2>
+          </div>
+          <div class="project-features">
+            <article class="project-feature">
+              <img src="./assets/work/dhaka-metro/home-700.webp" srcset="./assets/work/dhaka-metro/home-700.webp 700w, ./assets/work/dhaka-metro/home.webp 1400w" sizes="(max-width:860px) calc(100vw - 40px), 660px" width="1400" height="984" alt="Metro schedule with first and last train times" loading="lazy" decoding="async" />
+              <div>
+                <h3>Shows today’s times</h3>
+                <p>See the first and last train, a countdown and the timetable for each hour, in both directions.</p>
+              </div>
+            </article>
+            <article class="project-feature">
+              <img src="./assets/work/dhaka-metro/fare-700.webp" srcset="./assets/work/dhaka-metro/fare-700.webp 700w, ./assets/work/dhaka-metro/fare.webp 1400w" sizes="(max-width:860px) calc(100vw - 40px), 660px" width="1400" height="984" alt="Metro fare from Uttara North to Motijheel" loading="lazy" decoding="async" />
+              <div>
+                <h3>Finds the fare</h3>
+                <p>Choose two stations to see the ticket price and the stops along the way.</p>
+              </div>
+            </article>
+            <article class="project-feature">
+              <img src="./assets/work/dhaka-metro/bus-700.webp" srcset="./assets/work/dhaka-metro/bus-700.webp 700w, ./assets/work/dhaka-metro/bus.webp 1400w" sizes="(max-width:860px) calc(100vw - 40px), 660px" width="1400" height="984" alt="Dhaka bus fare search" loading="lazy" decoding="async" />
+              <div>
+                <h3>Covers buses too</h3>
+                <p>Search for bus stops in Bangla or English and see the fare from the printed fare charts.</p>
+              </div>
+            </article>
+            <article class="project-feature">
+              <img src="./assets/work/dhaka-metro/plan-700.webp" srcset="./assets/work/dhaka-metro/plan-700.webp 700w, ./assets/work/dhaka-metro/plan.webp 1400w" sizes="(max-width:860px) calc(100vw - 40px), 660px" width="1400" height="984" alt="Journey planner with bus, metro and note steps" loading="lazy" decoding="async" />
+              <div>
+                <h3>Plans a journey</h3>
+                <p>Put bus, metro and walking steps together, see the total fare and share the plan.</p>
+              </div>
+            </article>
+          </div>
+        </section>
+
+        <section class="project-detail-section reveal">
+          <div class="section-heading">
+            <h2>On a phone</h2>
+          </div>
+          <div class="project-phones" tabindex="0" role="group" aria-label="Phone screenshots">
+            <figure>
+              <img src="./assets/work/dhaka-metro/mobile-home.webp" width="600" height="1298" alt="Metro schedule on a phone" loading="lazy" decoding="async" />
+              <figcaption>Check the times</figcaption>
+            </figure>
+            <figure>
+              <img src="./assets/work/dhaka-metro/mobile-fare.webp" width="600" height="1298" alt="Metro fare on a phone" loading="lazy" decoding="async" />
+              <figcaption>Find a fare</figcaption>
+            </figure>
+            <figure>
+              <img src="./assets/work/dhaka-metro/mobile-bangla.webp" width="600" height="1298" alt="Metro schedule in Bangla on a phone" loading="lazy" decoding="async" />
+              <figcaption>Read it in Bangla</figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <section class="project-detail-section reveal">
+          <div class="section-heading">
+            <h2>How it works</h2>
+          </div>
+          <div class="about-grid">
+            <p>The times come from a stored timetable, not live train tracking. The site is independent of the metro operator.</p>
+            <p>It uses plain PHP and very little JavaScript, so it opens quickly on slow connections.</p>
           </div>
         </section>
       </main>

@@ -15,11 +15,14 @@ main .eyebrow { margin-bottom:12px; }
 .cv-viewer-header h2 { font-size:1.5rem; }
 .cv-notice { margin-top:16px; }
 .cv-document { display:block; width:100%; height:clamp(420px,75vh,960px); margin-top:18px; border:1px solid var(--edge); border-radius:12px; }
-.experience-tools-grid { display:grid; margin-top:30px; }
-.experience-tool-group { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,2.6fr); gap:6px 40px; padding:20px 0; border-top:1px solid var(--edge); }
-.experience-tool-group h3 { font-size:1.0625rem; line-height:1.7; letter-spacing:0; }
-.experience-tool-list { list-style:none; margin:0; padding:0; color:var(--soft); }
-.experience-tool-list li { display:inline-block; }
-.experience-tool-list li:not(:last-child)::after { content:","; }
-@media (max-width:620px) { .cv-form-row .button { flex:1 1 auto; } #cv-close { padding-inline:16px; } .timeline-item > h3 { margin-top:6px; } .experience-tool-group { grid-template-columns:minmax(0,1fr); } }
+@media (max-width:620px) { .cv-form-row .button { flex:1 1 auto; } #cv-close { padding-inline:16px; } .timeline-item > h3 { margin-top:6px; } }
 .timeline-item .blog-tags { margin:6px 0; }
+/* Tools: logo and name in aligned columns */
+.experience-tools-grid { display:grid; margin-top:34px; }
+.experience-tool-group { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,2.8fr); gap:16px 40px; padding:28px 0; border-top:1px solid var(--edge); }
+.experience-tool-group h3 { font-size:1.15rem; line-height:1.5; }
+.experience-tool-list { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px 20px; list-style:none; margin:0; padding:0; }
+.experience-tool-list li { display:flex; align-items:center; gap:11px; font-size:1rem; line-height:1.35; }
+.experience-tool-list img { flex:none; width:26px; height:26px; object-fit:contain; }
+@media (max-width:860px) { .experience-tool-list { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+@media (max-width:620px) { .experience-tool-group { grid-template-columns:minmax(0,1fr); } .experience-tool-list { grid-template-columns:repeat(2,minmax(0,1fr)); } }
